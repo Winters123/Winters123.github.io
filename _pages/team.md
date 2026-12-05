@@ -20,12 +20,14 @@ permalink: /team/
         <div class="member-names"><span class="member-name">刘承鑫</span><span class="member-name">师慕风</span><span class="member-name">李亦婷</span><span class="member-name">简智康</span></div>
         <div class="member-sub">2026 级</div>
         <div class="member-names"><span class="member-name">陈泓嘉</span><span class="member-name">汪宇</span></div>
+        <div class="member-sub">2027 级（明年入学）</div>
+        <div class="member-names"><span class="member-name">黎万伟</span><span class="member-name">贾涵潇</span></div>
     </div>
 </div>
 
 ## 工程师 / 科研助理
 
-<div class="member-names"><span class="member-name">唐石画</span></div>
+<div class="member-names"><span class="member-name">唐石画</span><span class="member-name">田孝</span></div>
 
 ## 已毕业学生
 

@@ -38,11 +38,10 @@ hide_title: true
 
 ## 研究方向
 
-我的研究聚焦**高性能网络与网络系统安全**，主要包括：
+我的研究聚焦**高性能在网计算**与**网络与系统安全**，主要包括：
 
-- **网络与系统安全**：智能化高速流量分析、LLM辅助的网络结构测绘与分析
-- **在网计算**：面向分布式 AI 训练与推理系统的网内加速协议与架构
-- **可编程数据平面**：高速可编程网络系统、基于PISA/RMT架构的交换芯片结构设计
+- **高性能在网计算**：面向分布式 AI 训练与推理系统的网内加速协议与架构，以及高速可编程网络系统、基于 PISA/RMT 架构的交换芯片结构设计
+- **网络与系统安全**：智能化高速流量分析、LLM 辅助的网络结构测绘与分析
 
 ## 学生培养与教学
 
@@ -71,10 +70,12 @@ hide_title: true
         <div class="member-names"><span class="member-name">刘承鑫</span><span class="member-name">师慕风</span><span class="member-name">李亦婷</span><span class="member-name">简智康</span></div>
         <div class="member-sub">2026 级</div>
         <div class="member-names"><span class="member-name">陈泓嘉</span><span class="member-name">汪宇</span></div>
+        <div class="member-sub">2027 级（明年入学）</div>
+        <div class="member-names"><span class="member-name">黎万伟</span><span class="member-name">贾涵潇</span></div>
     </div>
     <div class="member-group">
         <h4>工程师 / 科研助理</h4>
-        <div class="member-names"><span class="member-name">唐石画</span></div>
+        <div class="member-names"><span class="member-name">唐石画</span><span class="member-name">田孝</span></div>
         <h4 class="member-gap">已毕业学生</h4>
         <div class="member-sub">2022 级</div>
         <div class="member-names"><span class="member-name member-alumni">程雪谭</span><span class="member-name member-alumni">梁潇龙</span></div>
@@ -83,7 +84,7 @@ hide_title: true
 
 <div class="join-card">
     <h3>加入我们</h3>
-    <p>如果你正在考虑读研/博，对网络与系统安全、在网计算、可编程网络等等方向存在一定的了解或兴趣，欢迎加入我们的课题组。无论你来自本校还是外校，只要自驱力强、乐于动手用设计解决真实问题，我都非常欢迎你与我联系。</p>
+    <p>如果你正在考虑读研/博，对高性能在网计算、网络与系统安全这些方向存在一定的了解或兴趣，欢迎加入我们的课题组。无论你来自本校还是外校，只要自驱力强、乐于动手用设计解决真实问题，我都非常欢迎你与我联系。</p>
     <p>请将<strong>简历</strong>与你的<strong>兴趣方向</strong>发送至 <a href="mailto:yangxiangrui11@nudt.edu.cn">yangxiangrui11@nudt.edu.cn</a>，期待与你交流。</p>
 </div>
 

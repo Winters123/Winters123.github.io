@@ -12,9 +12,9 @@ permalink: /cv/
 
 **邮箱**：yangxiangrui11@nudt.edu.cn
 
-**Google Scholar**：[学术主页](https://scholar.google.com/citations?hl=en&user=kzbAzGEAAAAJ)　|　**GitHub**：[Winters123](https://github.com/Winters123)
+**Google Scholar**：[学术主页](https://scholar.google.com/citations?hl=en&user=kzbAzGEAAAAJ)　·　**GitHub**：[Winters123](https://github.com/Winters123)
 
-2021 年于国防科技大学获博士学位（本硕博均科大），博士期间赴英国伦敦玛丽女王大学（QMUL）联合培养。主要从事**高性能网络与网络系统安全**研究，在 ACM SIGCOMM、USENIX NSDI 等国际顶级会议及 IEEE/ACM ToN 等权威期刊发表论文 30 余篇（CCF-A 类 10 余篇），授权国家发明专利 10 项，主持国家级、省部级科研项目多项，近五年项目总经费超过 1000 万元。多项成果实现产业落地：开源系统 FastRMT 被 Xilinx OpenNIC、迈普通信网卡、星载交换芯片等核心产品采用，FlexTSN 交换模型融入银河衡芯国产 TSN 芯片。2026 年入选**湖南省芙蓉计划青年人才**。
+2021 年于国防科技大学获博士学位（本硕博均科大），博士期间赴英国伦敦玛丽女王大学（QMUL）联合培养。主要从事**高性能在网计算与网络与系统安全**研究，在 ACM SIGCOMM、USENIX NSDI 等国际顶级会议及 IEEE/ACM ToN 等权威期刊发表论文 30 余篇（CCF-A 类 10 余篇），授权国家发明专利 10 项，主持国家级、省部级科研项目多项，近五年项目总经费超过 1000 万元。多项成果实现产业落地：开源系统 FastRMT 被 Xilinx OpenNIC、迈普通信网卡、星载交换芯片等核心产品采用，FlexTSN 交换模型融入银河衡芯国产 TSN 芯片。2026 年入选**湖南省芙蓉计划青年人才**。
 
 ---
 
@@ -30,10 +30,8 @@ permalink: /cv/
 
 ## 研究方向
 
+- **高性能在网计算**：面向分布式 AI 训练与推理系统的网内加速，以及高速可编程网络系统、基于 FPGA 的网内处理
 - **网络与系统安全**：智能化网络流量分析、FPGA/CPU 异构高性能网络处理
-- **在网计算**：面向分布式 AI 训练与推理系统的网内加速
-- **可编程数据平面**：高速可编程网络系统、基于 FPGA 的网内处理
-- **时间敏感网络（TSN）**：确定性交换模型与国产 TSN 芯片
 
 ## 代表性系统与开源成果
 
