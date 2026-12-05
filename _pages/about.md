@@ -90,6 +90,16 @@ hide_title: true
 ## 动态
 
 <div class="news-item">
+    <div class="news-date">2026.12</div>
+    <p>获评第 20 届<strong>霍英东教育基金会青年教师基金</strong>（全国 100 项）。</p>
+</div>
+
+<div class="news-item">
+    <div class="news-date">2026.11</div>
+    <p>指导 2026 级硕士生陈泓嘉的论文 <strong>"OASIS：面向多租户云的粒度可配置在网聚合服务"</strong>（陈泓嘉第一作者）获 <strong>CCF 中国计算机网络大会（ChinaNet）最佳论文提名</strong>。</p>
+</div>
+
+<div class="news-item">
     <div class="news-date">2026.10</div>
     <p>受邀作为嘉宾参加 <strong>CCF YOCSEF 上海 CLUB 活动</strong>"当'许愿式编程'成为现实：系统类教学何去何从？"，与复旦大学、西安电子科技大学、华为等单位的专家共同探讨 Agentic AI 时代系统类教学的坚守与变革（2026.10.31，上海）。</p>
 </div>
