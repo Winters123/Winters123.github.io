@@ -7,6 +7,14 @@
     <meta name="description" content="{{ site.description }}">
     <meta name="author" content="{{ site.author }}">
     <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v={{ site.time | date: '%Y%m%d%H%M%S' }}">
+    <script>
+      (function () {
+        var theme;
+        try { theme = localStorage.getItem('theme'); } catch (e) {}
+        if (!theme) theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        document.documentElement.setAttribute('data-theme', theme);
+      })();
+    </script>
     {% feed_meta %}
     {% seo %}
 </head>
@@ -21,6 +29,7 @@
                 <li><a href="{{ '/publications/' | relative_url }}">论文</a></li>
                 <li><a href="{{ '/projects/' | relative_url }}">项目</a></li>
                 <li><a href="{{ '/cv/' | relative_url }}">简历</a></li>
+                <li><button id="theme-toggle" type="button" aria-label="切换深色/浅色模式">dark</button></li>
             </ul>
         </nav>
     </header>
@@ -33,5 +42,21 @@
         <p>&copy; {{ 'now' | date: "%Y" }} 杨翔瑞（Xiangrui Yang）· 保留所有权利</p>
         <p>国防科技大学计算机学院 · 长沙</p>
     </footer>
+    <script>
+      (function () {
+        var root = document.documentElement;
+        var btn = document.getElementById('theme-toggle');
+        function render() {
+          btn.textContent = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+        }
+        btn.addEventListener('click', function () {
+          var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+          root.setAttribute('data-theme', next);
+          try { localStorage.setItem('theme', next); } catch (e) {}
+          render();
+        });
+        render();
+      })();
+    </script>
 </body>
 </html>
