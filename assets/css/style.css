@@ -137,16 +137,6 @@ h1, h2, h3, h4 {
     line-height: 1.4;
 }
 
-h1::before { content: "# "; }
-h2::before { content: "## "; }
-h3::before { content: "### "; }
-h4::before { content: "#### "; }
-
-h1::before, h2::before, h3::before, h4::before {
-    color: var(--muted);
-    font-weight: 400;
-}
-
 h1 {
     font-size: 1.6rem;
     margin: 0 0 20px;
@@ -282,10 +272,6 @@ tr:nth-child(2n) td {
     font-size: 1.6rem;
 }
 
-.profile-info h1::before {
-    content: none;
-}
-
 .profile-info .title,
 .profile-info .affiliation {
     color: var(--muted);
@@ -366,10 +352,6 @@ tr:nth-child(2n) td {
     margin: 16px 0 32px;
     padding: 2px 0 2px 18px;
     border-left: 4px solid var(--border);
-}
-
-.join-card h3::before {
-    content: "$ ";
 }
 
 .join-card p:last-child {
