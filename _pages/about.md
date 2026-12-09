@@ -96,6 +96,11 @@ hide_title: true
 </div>
 
 <div class="news-item">
+    <div class="news-date">2026.12</div>
+    <p>获<strong>互联网体系结构全国重点实验室 2026 年度开放课题（重点课题）</strong>立项资助，项目"异构协同的高速可信电信网会话重组机理与方法"（课题编号 HLW2026ZD15）。</p>
+</div>
+
+<div class="news-item">
     <div class="news-date">2026.11</div>
     <p>指导 2026 级硕士生陈泓嘉的论文 <strong>"OASIS：面向多租户云的粒度可配置在网聚合服务"</strong>（陈泓嘉第一作者）获 <strong>CCF 中国计算机网络大会（ChinaNet）最佳论文提名</strong>。</p>
 </div>
