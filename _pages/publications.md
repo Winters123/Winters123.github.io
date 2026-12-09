@@ -79,12 +79,6 @@ permalink: /publications/
     <div class="pub-venue"><em>IEEE/ACM Transactions on Networking</em>, 2025, 33(1): 3009-3023</div>
 </div>
 
-<div class="pub-item">
-    <div class="pub-title"><a href="https://doi.org/10.1109/icme59968.2025.11209980">HeteroGNN: A Heterogeneous Stage Division Based GNN Training Framework to Maximize CPU-GPU Parallelism</a> <span class="pub-tag">CCF-B</span><span class="pub-dir">在网计算</span></div>
-    <div class="pub-authors"><strong class="first-author">Xiangrui Yang†</strong>, Zhihao Zeng, Jiawei Yang, Yekang Zhan, Qiang Cao, Jie Yao</div>
-    <div class="pub-venue"><em>IEEE ICME</em>, 2025</div>
-</div>
-
 <h2>2024</h2>
 
 <div class="pub-item pub-item-featured">
