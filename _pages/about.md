@@ -92,6 +92,16 @@ hide_title: true
 
 <div class="news-item">
     <div class="news-date">2026.12</div>
+    <p>指导 2026 级博士生陈远风（第一作者）的论文 <strong>"All for One, One for All: A Data-Plane Architecture Bridging Per-Packet and Collective Execution for In-Network Aggregation"</strong> 被 <strong>USENIX NSDI 2027</strong> 录用，本人为唯一通讯作者。</p>
+</div>
+
+<div class="news-item">
+    <div class="news-date">2026.12</div>
+    <p>与北京大学团队合作的论文 <strong>"TRIAD: An INC-Native Transport with In-band Resource Coordination"</strong> 被 <strong>USENIX NSDI 2027</strong> 录用。</p>
+</div>
+
+<div class="news-item">
+    <div class="news-date">2026.12</div>
     <p>获评第 20 届<strong>霍英东教育基金会青年教师基金</strong>（全国 100 项）。</p>
 </div>
 
