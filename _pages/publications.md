@@ -13,6 +13,20 @@ permalink: /publications/
 
 <p class="pub-legend">研究方向：<span class="pub-dir">在网计算</span><span class="pub-dir">可编程数据平面</span><span class="pub-dir">时间敏感网络</span><span class="pub-dir">网络系统与安全</span>　　完整论文列表另见 <a href="https://scholar.google.com/citations?hl=en&user=kzbAzGEAAAAJ">Google Scholar</a> 主页。</p>
 
+<h2>2027</h2>
+
+<div class="pub-item pub-item-featured">
+    <div class="pub-title">All for One, One for All: A Data-Plane Architecture Bridging Per-Packet and Collective Execution for In-Network Aggregation <span class="pub-tag">CCF-A</span><span class="pub-badge">代表作</span><span class="pub-dir">在网计算</span></div>
+    <div class="pub-authors"><strong class="first-author">Yuanfeng Chen†</strong>, Chengxin Liu, Yuanhang Gao, Hongjia Chen, Ruizhe Zhou, Yitao Yuan, Junkai Chen, Junjie Wang, Wei Chen, Jinshu Su, Wenfei Wu, <strong class="corresponding-author">Xiangrui Yang*</strong></div>
+    <div class="pub-venue"><em>USENIX NSDI</em>, 2027 <strong>（唯一通讯作者）</strong></div>
+</div>
+
+<div class="pub-item">
+    <div class="pub-title">TRIAD: An INC-Native Transport with In-band Resource Coordination <span class="pub-tag">CCF-A</span><span class="pub-dir">在网计算</span></div>
+    <div class="pub-authors">Ruizhe Zhou, Ziyu Wang, Yuan Yao, Tianyu Bai, Haoyang Tian, Weize Gao, Junkai Chen, Shaoke Fang, Yitao Yuan, Jianglong Nie, Yuanfeng Chen, <strong>Xiangrui Yang</strong>, Wenfei Wu</div>
+    <div class="pub-venue"><em>USENIX NSDI</em>, 2027</div>
+</div>
+
 <h2>2026</h2>
 
 <div class="pub-item pub-item-featured">

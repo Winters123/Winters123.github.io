@@ -41,15 +41,17 @@ permalink: /cv/
 
 ## 代表性论文
 
-1. **EPIC: Abstraction and Polymorphism of In-Network Collectives on Ethernet** - ACM SIGCOMM, 2026
-2. **CacheParallel: Comprehensively Exploring Multi-level Acceleration for Diffusion Models** - ACM/IEEE DAC, 2026
-3. **ReMu: Bridging Fidelity and Flexibility in High-Mobility Network Emulation at Microsecond Scale** - ACM/IEEE IWQoS, 2026
-4. **Magneto: Load-Balanced Key-Value Service** - IEEE TSC, 2025
-5. **FooDog: Empower TSN for Efficient Policing** - IEEE/ACM ToN, 2025
-6. **Megabits Down to Kilobits: Memory-Efficient TAS for TSN** - DAC 2025
-7. **Isolation Mechanisms for High-Speed Packet-Processing Pipelines** - USENIX NSDI, 2022
-8. **FastRMT: A High-Speed Data Plane Programmable System** - 《计算机研究与发展》, 2024
-9. **Making QUIC Quicker with NIC Offload** - ACM SIGCOMM EPIQ, 2020
+1. **All for One, One for All: A Data-Plane Architecture Bridging Per-Packet and Collective Execution for In-Network Aggregation** - USENIX NSDI, 2027（唯一通讯作者）
+2. **TRIAD: An INC-Native Transport with In-band Resource Coordination** - USENIX NSDI, 2027
+3. **EPIC: Abstraction and Polymorphism of In-Network Collectives on Ethernet** - ACM SIGCOMM, 2026
+4. **CacheParallel: Comprehensively Exploring Multi-level Acceleration for Diffusion Models** - ACM/IEEE DAC, 2026
+5. **ReMu: Bridging Fidelity and Flexibility in High-Mobility Network Emulation at Microsecond Scale** - ACM/IEEE IWQoS, 2026
+6. **Magneto: Load-Balanced Key-Value Service** - IEEE TSC, 2025
+7. **FooDog: Empower TSN for Efficient Policing** - IEEE/ACM ToN, 2025
+8. **Megabits Down to Kilobits: Memory-Efficient TAS for TSN** - DAC 2025
+9. **Isolation Mechanisms for High-Speed Packet-Processing Pipelines** - USENIX NSDI, 2022
+10. **FastRMT: A High-Speed Data Plane Programmable System** - 《计算机研究与发展》, 2024
+11. **Making QUIC Quicker with NIC Offload** - ACM SIGCOMM EPIQ, 2020
 
 完整列表见 [论文](/publications/) 页面。
 
