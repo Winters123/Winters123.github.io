@@ -7,20 +7,27 @@ hide_title: true
 
 <div class="profile-grid">
     <div class="profile-image">
-        <img src="{{ '/assets/img/profile.png' | relative_url }}" alt="杨翔瑞" style="width: 170px; height: 170px; border-radius: 12px; object-fit: cover;">
+        <img src="{{ '/assets/img/profile.png' | relative_url }}" alt="杨翔瑞" width="170" height="170">
     </div>
     <div class="profile-info">
-        <h1>杨翔瑞（Xiangrui Yang）</h1>
+        <h1>杨翔瑞 <span lang="en">Xiangrui Yang</span></h1>
         <p class="title">副教授 · 硕士生导师</p>
         <p class="affiliation">国防科技大学 计算机学院</p>
         <p class="affiliation">湖南 · 长沙</p>
         <div class="profile-links">
-            <a class="profile-link" href="mailto:yangxiangrui11@nudt.edu.cn">📧 邮箱</a>
+            <a class="profile-link" href="mailto:yangxiangrui11@nudt.edu.cn">邮箱</a>
             <a class="profile-link" href="https://scholar.google.com/citations?hl=en&user=kzbAzGEAAAAJ">Google Scholar</a>
             <a class="profile-link" href="https://github.com/Winters123">GitHub</a>
         </div>
     </div>
 </div>
+
+<nav class="index-links" aria-label="首页目录">
+    <a href="#研究方向">研究方向</a>
+    <a href="#课题组成员">课题组成员</a>
+    <a href="#join">加入我们</a>
+    <a href="#动态">近期动态</a>
+</nav>
 
 我是[国防科技大学计算机学院](https://english.nudt.edu.cn/)的**副教授、硕士生导师**，省部级青年人才，作为执行委员参与CCF互联网专委和网络与系统安全专委的相关活动。我分别在2015,2017,2021年获得了国防科技大学的本科、硕士、博士学位并留校工作。我曾在2019–2020年由CSC资助赴[英国伦敦玛丽女王大学](https://www.qmul.ac.uk/)联合培养（合作导师 [Gianni Antichi](https://gianniantichi.github.io/)），也曾于不同时期在多个科研/业务性质研究所和部门工作（代职、交流），这些经历帮助我建立起更加全面的对网络与系统安全行业国家需求的认知。
 
@@ -82,7 +89,7 @@ hide_title: true
     </div>
 </div>
 
-<div class="join-card">
+<div class="join-card" id="join">
     <h3>加入我们</h3>
     <p>如果你正在考虑读研/博，对高性能在网计算、网络与系统安全这些方向存在一定的了解或兴趣，欢迎加入我们的课题组。无论你来自本校还是外校，只要自驱力强、乐于动手用设计解决真实问题，我都非常欢迎你与我联系。</p>
     <p>请将<strong>简历</strong>与你的<strong>兴趣方向</strong>发送至 <a href="mailto:yangxiangrui11@nudt.edu.cn">yangxiangrui11@nudt.edu.cn</a>，期待与你交流。</p>
