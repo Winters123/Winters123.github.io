@@ -35,7 +35,7 @@ FastRMT 支持 100 Gbps 线速处理，单级匹配延迟约 20 ns，提供 200 
 
 <p class="proj-subtitle">灵活 TSN 交换模型 · 融入全球首个 TSN 开源项目与国产芯片</p>
 
-**研究背景**：工业互联网、车载网络等场景要求微秒级确定性时延，而传统以太网"尽力而为"的转发无法满足。TSN（时间敏感网络）通过时间感知整形、门控调度等机制提供确定性保障，但交换芯片长期依赖进口。FlexTSN 提出软硬件协同的灵活 TSN 交换实现模型，让时间敏感调度逻辑可裁剪、可移植。
+**研究背景**：工业互联网、车载网络等场景要求微秒级确定性时延，而传统以太网“尽力而为”的转发无法满足。TSN（时间敏感网络）通过时间感知整形、门控调度等机制提供确定性保障，但交换芯片长期依赖进口。FlexTSN 提出软硬件协同的灵活 TSN 交换实现模型，让时间敏感调度逻辑可裁剪、可移植。
 
 <div class="proj-figure">
     <img src="{{ '/assets/img/flextsn-node.png' | relative_url }}" alt="FlexTSN 节点架构">
@@ -44,12 +44,12 @@ FastRMT 支持 100 Gbps 线速处理，单级匹配延迟约 20 ns，提供 200 
 
 ### OpenTSN 开源项目与国产芯片落地
 
-FlexTSN 后续融入 <a href="https://gitee.com/opentsn">OpenTSN</a>——全球首个 TSN 开源项目，围绕其灵活交换模型发表多篇论文（FooDog，IEEE/ACM ToN 2025；Megabits Down to Kilobits，DAC 2025；Hebo，IWQoS 2024 等）。核心架构进一步融入银河衡芯"枫林一号"HX-DS09 TSN 交换芯片，实现从开源模型到国产芯片的落地。
+FlexTSN 后来融入 <a href="https://gitee.com/opentsn">OpenTSN</a>——全球首个 TSN 开源项目，课题组围绕其灵活交换模型发表多篇论文（FooDog，IEEE/ACM ToN 2025；Megabits Down to Kilobits，DAC 2025；Hebo，IWQoS 2024 等）。其核心架构进一步用于银河衡芯“枫林一号”HX-DS09 TSN 交换芯片，实现了从开源模型到国产芯片的落地。
 
 <div class="proj-figure">
     <img src="{{ '/assets/img/fenglin-chip.png' | relative_url }}" alt="枫林一号 TSN 交换芯片">
 </div>
-<p class="proj-figure-cap">银河衡芯"枫林一号"HX-DS09 TSN 交换芯片（130 nm 流片）</p>
+<p class="proj-figure-cap">银河衡芯“枫林一号”HX-DS09 TSN 交换芯片（130 nm 流片）</p>
 
 FlexTSN 于 2019 年开源发布，相关架构采用 130 nm 工艺流片，交换功耗低于 0.5 W。
 
@@ -59,7 +59,7 @@ FlexTSN 于 2019 年开源发布，相关架构采用 130 nm 工艺流片，交�
 
 <p class="proj-subtitle">FPGA 转发平面 + CPU 控制平面 · 推广至 8 所高校</p>
 
-**研究背景**：网络系统教学长期面临"理论抽象、实验黑盒"的困境：学生只能配置现成设备，看不到也改不了转发逻辑。FAST 以 FPGA 为转发平面核心、CPU 运行控制平面，把交换机内部流水线完整开放给教学与科研，让学生从"用网络"走向"造网络"。
+**研究背景**：网络系统教学长期面临“理论抽象、实验黑盒”的困境：学生只能配置现成设备，看不到也改不了转发逻辑。FAST 以 FPGA 为转发平面核心、CPU 运行控制平面，把交换机内部流水线完整开放给教学与科研，让学生从“用网络”走向“造网络”。
 
 <div class="proj-figures">
     <img src="{{ '/assets/img/fast-software-arch.png' | relative_url }}" alt="FAST 软件架构">
@@ -67,12 +67,12 @@ FlexTSN 于 2019 年开源发布，相关架构采用 130 nm 工艺流片，交�
 </div>
 <p class="proj-figure-cap">FAST 软件架构：CPU 上的控制平面与协议栈 ｜ FAST 硬件架构：FPGA 上的可重构转发流水线</p>
 
-作为负责人设计开发的 FAST（FPGA Accelerated Switching plaTform）可重构 SDN 交换平台，已推广至北京邮电大学、电子科技大学、东南大学、北京大学等 8 所高校，支撑计算机网络、路由与交换技术等 4 门以上课程教学，并支撑外部团队发表 2 篇顶会顶刊论文（SIGCOMM、IEEE/ACM ToN）。
+作为负责人设计开发的 FAST（FPGA Accelerated Switching plaTform）可重构 SDN 交换平台，已推广至北京邮电大学、电子科技大学、东南大学、北京大学等 8 所高校，支撑计算机网络、路由与交换技术等 4 门以上课程教学，并支撑香港理工大学、北京大学等外部团队发表 2 篇顶会顶刊论文（SIGCOMM、IEEE/ACM ToN）。
 
-**教学影响**：支撑港理工、北大等团队发表 SIGCOMM、IEEE/ACM ToN 等顶会顶刊论文；基于 FAST 的 DNS 劫持与防护教学案例获 CPEC 2026 优秀案例一等奖。项目主页：<a href="https://fast-switch.github.io/">fast-switch.github.io</a>
+**教学影响**：基于 FAST 的 DNS 劫持与防护教学案例获 CPEC 2026 优秀案例一等奖。项目主页：<a href="https://fast-switch.github.io/">fast-switch.github.io</a>
 
 ## 科研项目
 
 主持及参与国家级、省部级与横向科研项目<strong>10 余项</strong>，近五年项目总经费超过 <strong>1000 万元</strong>。研究内容覆盖可编程网络与可编程数据平面、DPU 软硬协同加速、算力网络与在网计算、时间敏感网络以及网络系统安全等方向。
 
-项目类型包括国家级科研项目、省部级人才计划与重点研发课题、全国重点实验室基金、省自然科学基金以及企业横向合作，多数成果已在国产芯片、网卡、交换设备与教学平台中落地。科研经费充足，可为研究生的科研训练、实验平台建设与学术交流提供稳定支持。
+项目类型包括国家级科研项目、省部级人才计划、全国重点实验室基金、省自然科学基金，以及作为子课题负责人参与的省部级重点研发课题和军工横向课题；多数成果已在国产芯片、网卡、交换设备与教学平台中落地。科研经费充足，可为研究生的科研训练、实验平台建设与学术交流提供稳定支持。
