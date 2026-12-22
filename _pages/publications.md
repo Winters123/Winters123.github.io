@@ -95,31 +95,31 @@ permalink: /publications/
 </div>
 
 <div class="pub-item">
-    <div class="pub-title"><a href="https://doi.org/10.1109/ispa63168.2024.00178">Optimizing In-network Caching for Key-Value Stores under Write-intensive Workloads</a> <span class="pub-dir">在网计算</span></div>
+    <div class="pub-title"><a href="https://doi.org/10.1109/ispa63168.2024.00178">Optimizing In-network Caching for Key-Value Stores under Write-intensive Workloads</a> <span class="pub-tag">CCF-C</span><span class="pub-dir">在网计算</span></div>
     <div class="pub-authors">Yuanhang Gao, Yingwen Chen, <strong>Xiangrui Yang</strong>, Huan Zhou, Shihua Tang, Yuanfeng Chen, Ming Xu</div>
     <div class="pub-venue"><em>IEEE ISPA</em>, 2024</div>
 </div>
 
 <div class="pub-item">
-    <div class="pub-title"><a href="https://doi.org/10.1145/3663408.3665905">WeMu: A Design of Wireless Network Emulator</a> <span class="pub-dir">网络系统与安全</span></div>
+    <div class="pub-title"><a href="https://doi.org/10.1145/3663408.3665905">WeMu: A Design of Wireless Network Emulator</a> <span class="pub-tag">CCF-C</span><span class="pub-dir">网络系统与安全</span></div>
     <div class="pub-authors">Mingtai Lv, <strong>Xiangrui Yang</strong>, Huan Zhou, Wenfei Wu, Yusheng Xia, Jinshu Su</div>
     <div class="pub-venue"><em>ACM APNet</em>, 2024</div>
 </div>
 
 <div class="pub-item">
-    <div class="pub-title"><a href="https://doi.org/10.1109/jiot.2024.3507533">GENDN: A Geospatially Enhanced NDN Framework for Location-Related Pub/Sub Services in NTN-Enabled IoT</a> <span class="pub-dir">网络系统与安全</span></div>
+    <div class="pub-title"><a href="https://doi.org/10.1109/jiot.2024.3507533">GENDN: A Geospatially Enhanced NDN Framework for Location-Related Pub/Sub Services in NTN-Enabled IoT</a> <span class="pub-tag">CCF-C</span><span class="pub-dir">网络系统与安全</span></div>
     <div class="pub-authors">Yingwen Chen, Xiangrui Liang, Huan Zhou, <strong>Xiangrui Yang</strong>, Lu Wu, Gaofeng Lv</div>
     <div class="pub-venue"><em>IEEE Internet of Things Journal</em>, 2024, 12(7): 8381-8393</div>
 </div>
 
 <div class="pub-item">
-    <div class="pub-title"><a href="https://doi.org/10.1145/3663408.3665816">A Geohash-based Naming Scheme for NDN Optimization</a> <span class="pub-dir">网络系统与安全</span></div>
+    <div class="pub-title"><a href="https://doi.org/10.1145/3663408.3665816">A Geohash-based Naming Scheme for NDN Optimization</a> <span class="pub-tag">CCF-C</span><span class="pub-dir">网络系统与安全</span></div>
     <div class="pub-authors">Xiaolong Liang, Yingwen Chen, Huan Zhou, <strong>Xiangrui Yang</strong>, Lin Wu</div>
     <div class="pub-venue"><em>ACM APNet</em>, 2024</div>
 </div>
 
 <div class="pub-item">
-    <div class="pub-title"><a href="https://doi.org/10.1109/ispa63168.2024.00154">GeoNDN: Naming the Localized Data with the Geohash-based Scheme for NDN Optimization</a> <span class="pub-dir">网络系统与安全</span></div>
+    <div class="pub-title"><a href="https://doi.org/10.1109/ispa63168.2024.00154">GeoNDN: Naming the Localized Data with the Geohash-based Scheme for NDN Optimization</a> <span class="pub-tag">CCF-C</span><span class="pub-dir">网络系统与安全</span></div>
     <div class="pub-authors">Yingwen Chen, Xiaolong Liang, Huan Zhou, <strong>Xiangrui Yang</strong>, Lin Wu, Gaofeng Lv</div>
     <div class="pub-venue"><em>IEEE ISPA</em>, 2024</div>
 </div>
@@ -131,6 +131,12 @@ permalink: /publications/
 </div>
 
 <h2>2023</h2>
+
+<div class="pub-item">
+    <div class="pub-title"><a href="https://doi.org/10.11897/SP.J.1016.01.2023.00001">FastRMT: An Opensource Programmable High-Speed Data Plane Design and Implementation</a> <span class="pub-tag">CCF-A</span><span class="pub-dir">可编程数据平面</span></div>
+    <div class="pub-authors"><strong class="first-author">Xiangrui Yang†</strong>, Lingbin Zeng, Shangsen Li, Yingwen Chen, Gaofeng Lv, Cheng Yang, Jinshu Su</div>
+    <div class="pub-venue"><em>Chinese Journal of Computers</em>, 2023, 第 1 期（总第 42 期）</div>
+</div>
 
 <div class="pub-item">
     <div class="pub-title"><a href="https://doi.org/10.1186/s13677-023-00518-3">Making Programmable Packet Scheduling Time-Sensitive with a FIFO Queue</a> <span class="pub-dir">时间敏感网络</span></div>
@@ -160,7 +166,7 @@ permalink: /publications/
 </div>
 
 <div class="pub-item">
-    <div class="pub-title"><a href="https://doi.org/10.1109/icfpt56656.2022.9974307">Memory-efficient RMT Matching Optimization Based on MBitTree</a> <span class="pub-dir">可编程数据平面</span></div>
+    <div class="pub-title"><a href="https://doi.org/10.1109/icfpt56656.2022.9974307">Memory-efficient RMT Matching Optimization Based on MBitTree</a> <span class="pub-tag">CCF-C</span><span class="pub-dir">可编程数据平面</span></div>
     <div class="pub-authors">Zhongpei Liu, Gaofeng Lv, Jichang Wang, <strong>Xiangrui Yang</strong></div>
     <div class="pub-venue"><em>IEEE FPT</em>, 2022</div>
 </div>
@@ -172,7 +178,7 @@ permalink: /publications/
 </div>
 
 <div class="pub-item">
-    <div class="pub-title"><a href="https://doi.org/10.23919/apnoms56106.2022.9919937">QUIC Cryption Offloading Based on NanoBPF</a> <span class="pub-dir">可编程数据平面</span></div>
+    <div class="pub-title"><a href="https://doi.org/10.23919/apnoms56106.2022.9919937">QUIC Cryption Offloading Based on NanoBPF</a> <span class="pub-tag">CCF-C</span><span class="pub-dir">可编程数据平面</span></div>
     <div class="pub-authors">Jichang Wang, Gaofeng Lv, Zhongpei Liu, <strong>Xiangrui Yang</strong></div>
     <div class="pub-venue"><em>IEEE APNOMS</em>, 2022</div>
 </div>
@@ -198,20 +204,20 @@ permalink: /publications/
 <h2>2021</h2>
 
 <div class="pub-item">
-    <div class="pub-title"><a href="https://doi.org/10.7544/issn1000-1239.2021.20190784">FlexTSN: A Flexible TSN Switch Implementation Model</a> <span class="pub-dir">时间敏感网络</span></div>
+    <div class="pub-title"><a href="https://doi.org/10.7544/issn1000-1239.2021.20190784">FlexTSN: A Flexible TSN Switch Implementation Model</a> <span class="pub-tag">CCF-A</span><span class="pub-dir">时间敏感网络</span></div>
     <div class="pub-authors"><strong class="first-author">Xiangrui Yang†</strong>, Jinli Yan, Bo Chen, Jintao Peng, Junshuai Li, Wei Quan, Zhigang Sun</div>
     <div class="pub-venue"><em>Journal of Computer Research and Development</em>, 2021</div>
     <div class="pub-links"><a class="pub-link" href="https://gitee.com/opentsn">OpenTSN 主页</a></div>
 </div>
 
 <div class="pub-item">
-    <div class="pub-title"><a href="https://doi.org/10.1145/3472716.3472870">CAMES</a> <span class="pub-dir">网络系统与安全</span></div>
+    <div class="pub-title"><a href="https://doi.org/10.1145/3472716.3472870">CAMES</a> <span class="pub-tag">CCF-C</span><span class="pub-dir">网络系统与安全</span></div>
     <div class="pub-authors"><strong class="first-author">Xiangrui Yang†</strong>, Chenglong Li, Ling Min Yang, Chuhao Han, Tao Li, Zhigang Sun</div>
     <div class="pub-venue"><em>ACM APNet</em>, 2021</div>
 </div>
 
 <div class="pub-item">
-    <div class="pub-title"><a href="https://doi.org/10.1145/3472716.3472868">Steal Task Scheduling from OS</a> <span class="pub-dir">网络系统与安全</span></div>
+    <div class="pub-title"><a href="https://doi.org/10.1145/3472716.3472868">Steal Task Scheduling from OS</a> <span class="pub-tag">CCF-C</span><span class="pub-dir">网络系统与安全</span></div>
     <div class="pub-authors">Xuyan Jiang, Wenwen Fu, <strong>Xiangrui Yang</strong>, Yinhan Sun, Zhigang Sun</div>
     <div class="pub-venue"><em>ACM APNet</em>, 2021</div>
 </div>
@@ -233,7 +239,7 @@ permalink: /publications/
 <h2>2019</h2>
 
 <div class="pub-item">
-    <div class="pub-title"><a href="https://doi.org/10.1145/3326285.3329067">FAST: A Framework for FPGA-Accelerated Switching and Testing</a> <span class="pub-dir">可编程数据平面</span></div>
+    <div class="pub-title"><a href="https://doi.org/10.1145/3326285.3329067">FAST: A Framework for FPGA-Accelerated Switching and Testing</a> <span class="pub-tag">CCF-B</span><span class="pub-dir">可编程数据平面</span></div>
     <div class="pub-authors"><strong class="first-author">Xiangrui Yang†</strong>, Zhigang Sun, Junnan Li, Jinli Yan, Tao Li, Wei Quan, Donglai Xu, Gianni Antichi</div>
     <div class="pub-venue"><em>ACM/IEEE IWQoS</em>, 2019</div>
     <div class="pub-links"><a class="pub-link" href="https://fast-switch.github.io/">项目主页</a></div>
@@ -246,7 +252,7 @@ permalink: /publications/
 </div>
 
 <div class="pub-item">
-    <div class="pub-title"><a href="https://doi.org/10.1109/hpcc/smartcity/dss.2019.00167">ORTF: Open-Source Reconfigurable Testing Framework for SDN Switches</a> <span class="pub-dir">可编程数据平面</span></div>
+    <div class="pub-title"><a href="https://doi.org/10.1109/hpcc/smartcity/dss.2019.00167">ORTF: Open-Source Reconfigurable Testing Framework for SDN Switches</a> <span class="pub-tag">CCF-C</span><span class="pub-dir">可编程数据平面</span></div>
     <div class="pub-authors">Yue Jiang, <strong>Xiangrui Yang</strong>, Hongyi Chen, Wei Quan, Zhigang Sun, Gaofeng Lv</div>
     <div class="pub-venue"><em>IEEE HPCC/SmartCity/DSS</em>, 2019</div>
 </div>
@@ -272,13 +278,13 @@ permalink: /publications/
 <h2>2018</h2>
 
 <div class="pub-item">
-    <div class="pub-title"><a href="https://doi.org/10.7544/issn1000-1239.2018.20170927">DrawerPipe: A Reconfigurable Packet Processing Pipeline for FPGA</a> <span class="pub-dir">可编程数据平面</span></div>
+    <div class="pub-title"><a href="https://doi.org/10.7544/issn1000-1239.2018.20170927">DrawerPipe: A Reconfigurable Packet Processing Pipeline for FPGA</a> <span class="pub-tag">CCF-A</span><span class="pub-dir">可编程数据平面</span></div>
     <div class="pub-authors">Junnan Li, <strong>Xiangrui Yang</strong>, Zhigang Sun</div>
     <div class="pub-venue"><em>Journal of Computer Research and Development</em>, 2018</div>
 </div>
 
 <div class="pub-item">
-    <div class="pub-title"><a href="https://doi.org/10.1155/2018/9649643">OverWatch: A Cross-Plane DDoS Attack Defense Framework with Collaborative Intelligence in SDN</a> <span class="pub-dir">网络系统与安全</span></div>
+    <div class="pub-title"><a href="https://doi.org/10.1155/2018/9649643">OverWatch: A Cross-Plane DDoS Attack Defense Framework with Collaborative Intelligence in SDN</a> <span class="pub-tag">CCF-C</span><span class="pub-dir">网络系统与安全</span></div>
     <div class="pub-authors">Biao Han, <strong>Xiangrui Yang</strong>, Zhigang Sun, Jinfeng Huang, Jinshu Su</div>
     <div class="pub-venue"><em>Security and Communication Networks</em>, 2018</div>
 </div>
@@ -286,7 +292,7 @@ permalink: /publications/
 <h2>2017</h2>
 
 <div class="pub-item">
-    <div class="pub-title"><a href="https://doi.org/10.1109/glocom.2017.8254079">SDN-Based DDoS Attack Detection with Cross-Plane Collaboration and Lightweight Flow Monitoring</a> <span class="pub-dir">网络系统与安全</span></div>
+    <div class="pub-title"><a href="https://doi.org/10.1109/glocom.2017.8254079">SDN-Based DDoS Attack Detection with Cross-Plane Collaboration and Lightweight Flow Monitoring</a> <span class="pub-tag">CCF-C</span><span class="pub-dir">网络系统与安全</span></div>
     <div class="pub-authors"><strong class="first-author">Xiangrui Yang†</strong>, Biao Han, Zhigang Sun, Jinfeng Huang</div>
     <div class="pub-venue"><em>IEEE Globecom</em>, 2017</div>
 </div>
