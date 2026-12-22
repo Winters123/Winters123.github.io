@@ -3,7 +3,5 @@ main:
     url: /
   - title: "论文"
     url: /publications/
-  - title: "项目"
-    url: /projects/
   - title: "简历"
     url: /cv/
