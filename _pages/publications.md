@@ -124,30 +124,12 @@ permalink: /publications/
     <div class="pub-venue"><em>IEEE ISPA</em>, 2024</div>
 </div>
 
-<div class="pub-item">
-    <div class="pub-title"><a href="https://doi.org/10.1007/978-981-97-0808-6_25">Popularity Cuckoo Filter: Always Keeping Popular Items in Mind</a> <span class="pub-dir">可编程数据平面</span></div>
-    <div class="pub-authors">Xuetan Cheng, Lailong Luo, Wei Zou, <strong>Xiangrui Yang</strong>, Deke Guo</div>
-    <div class="pub-venue"><em>Springer LNCS</em>, 2024</div>
-</div>
-
 <h2>2023</h2>
 
 <div class="pub-item">
     <div class="pub-title"><a href="https://doi.org/10.11897/SP.J.1016.01.2023.00001">FastRMT: An Opensource Programmable High-Speed Data Plane Design and Implementation</a> <span class="pub-tag">CCF-A</span><span class="pub-dir">可编程数据平面</span></div>
     <div class="pub-authors"><strong class="first-author">Xiangrui Yang†</strong>, Lingbin Zeng, Shangsen Li, Yingwen Chen, Gaofeng Lv, Cheng Yang, Jinshu Su</div>
     <div class="pub-venue"><em>Chinese Journal of Computers</em>, 2023, 第 1 期（总第 42 期）</div>
-</div>
-
-<div class="pub-item">
-    <div class="pub-title"><a href="https://doi.org/10.1186/s13677-023-00518-3">Making Programmable Packet Scheduling Time-Sensitive with a FIFO Queue</a> <span class="pub-dir">时间敏感网络</span></div>
-    <div class="pub-authors">Qian Lv, Xuyan Jiang, <strong>Xiangrui Yang</strong></div>
-    <div class="pub-venue"><em>Journal of Cloud Computing</em>, 2023, 12(1): 141</div>
-</div>
-
-<div class="pub-item">
-    <div class="pub-title"><a href="https://doi.org/10.1007/978-981-19-9697-9_3">Domain-Specific Programming Router Model</a> <span class="pub-dir">可编程数据平面</span></div>
-    <div class="pub-authors">Zhongpei Liu, Gaofeng Lv, Jichang Wang, <strong>Xiangrui Yang</strong></div>
-    <div class="pub-venue"><em>Springer CCIS</em>, 2023</div>
 </div>
 
 <h2>2022</h2>
@@ -172,36 +154,12 @@ permalink: /publications/
 </div>
 
 <div class="pub-item">
-    <div class="pub-title"><a href="https://doi.org/10.3390/electronics11182920">A Programmable SRv6 Processor for SFC</a> <span class="pub-dir">可编程数据平面</span></div>
-    <div class="pub-authors">Zhongpei Liu, Gaofeng Lv, Jichang Wang, <strong>Xiangrui Yang</strong></div>
-    <div class="pub-venue"><em>Electronics</em>, 2022, 11(18): 2920</div>
-</div>
-
-<div class="pub-item">
     <div class="pub-title"><a href="https://doi.org/10.23919/apnoms56106.2022.9919937">QUIC Cryption Offloading Based on NanoBPF</a> <span class="pub-tag">CCF-C</span><span class="pub-dir">可编程数据平面</span></div>
     <div class="pub-authors">Jichang Wang, Gaofeng Lv, Zhongpei Liu, <strong>Xiangrui Yang</strong></div>
     <div class="pub-venue"><em>IEEE APNOMS</em>, 2022</div>
 </div>
 
-<div class="pub-item">
-    <div class="pub-title"><a href="https://doi.org/10.3390/app12199581">Programmable Deterministic Zero-Copy DMA Mechanism for FPGA Accelerator</a> <span class="pub-dir">可编程数据平面</span></div>
-    <div class="pub-authors">Jichang Wang, Gaofeng Lv, Zhongpei Liu, <strong>Xiangrui Yang</strong></div>
-    <div class="pub-venue"><em>Applied Sciences</em>, 2022, 12(19): 9581</div>
-</div>
-
-<div class="pub-item">
-    <div class="pub-title"><a href="https://doi.org/10.1117/12.2628723">Programmable NIC-based Task Offload Framework</a> <span class="pub-dir">可编程数据平面</span></div>
-    <div class="pub-authors">Jinfeng Huang, <strong>Xiangrui Yang</strong></div>
-    <div class="pub-venue"><em>ECNCT</em>, 2022</div>
-</div>
-
-<div class="pub-item">
-    <div class="pub-title"><a href="https://doi.org/10.3390/electronics11152429">Stratosphere: A Fast Virtual Circuit Switch Layer for Data Center Network</a> <span class="pub-dir">网络系统与安全</span></div>
-    <div class="pub-authors">Lusha Mo, Gaofeng Lv, Baosheng Wang, <strong>Xiangrui Yang</strong></div>
-    <div class="pub-venue"><em>Electronics</em>, 2022, 11(15): 2429</div>
-</div>
-
-<h2>2021</h2>
+<h2>更早论文</h2>
 
 <div class="pub-item">
     <div class="pub-title"><a href="https://doi.org/10.7544/issn1000-1239.2021.20190784">FlexTSN: A Flexible TSN Switch Implementation Model</a> <span class="pub-tag">CCF-A</span><span class="pub-dir">时间敏感网络</span></div>
@@ -211,23 +169,21 @@ permalink: /publications/
 </div>
 
 <div class="pub-item">
-    <div class="pub-title"><a href="https://doi.org/10.1145/3472716.3472870">CAMES</a> <span class="pub-tag">CCF-C</span><span class="pub-dir">网络系统与安全</span></div>
-    <div class="pub-authors"><strong class="first-author">Xiangrui Yang†</strong>, Chenglong Li, Ling Min Yang, Chuhao Han, Tao Li, Zhigang Sun</div>
-    <div class="pub-venue"><em>ACM APNet</em>, 2021</div>
+    <div class="pub-title"><a href="https://doi.org/10.1145/3472716.3472870">CAMES: Enabling Centralized Automotive Embedded Systems with Time-Sensitive Network</a> <span class="pub-dir">时间敏感网络</span></div>
+    <div class="pub-authors"><strong class="first-author">Xiangrui Yang†</strong>, Chenglong Li, Ling Yang, Chuhao Han, Tao Li, Zhigang Sun</div>
+    <div class="pub-venue"><em>ACM SIGCOMM</em> (Poster and Demo Sessions), 2021: 85-87 <strong>（Demo）</strong></div>
 </div>
 
 <div class="pub-item">
-    <div class="pub-title"><a href="https://doi.org/10.1145/3472716.3472868">Steal Task Scheduling from OS</a> <span class="pub-tag">CCF-C</span><span class="pub-dir">网络系统与安全</span></div>
+    <div class="pub-title"><a href="https://doi.org/10.1145/3472716.3472868">Steal Task Scheduling from OS: Enabling Task-Network Co-Schedule for Time-Critical Traffic</a> <span class="pub-dir">时间敏感网络</span></div>
     <div class="pub-authors">Xuyan Jiang, Wenwen Fu, <strong>Xiangrui Yang</strong>, Yinhan Sun, Zhigang Sun</div>
-    <div class="pub-venue"><em>ACM APNet</em>, 2021</div>
+    <div class="pub-venue"><em>ACM SIGCOMM</em> (Poster and Demo Sessions), 2021: 53-55 <strong>（Poster）</strong></div>
 </div>
 
-<h2>2020</h2>
-
 <div class="pub-item pub-item-featured">
-    <div class="pub-title"><a href="https://doi.org/10.1145/3405796.3405827">Making QUIC Quicker with NIC Offload</a> <span class="pub-tag">CCF-A</span><span class="pub-badge">代表作</span><span class="pub-dir">可编程数据平面</span></div>
+    <div class="pub-title"><a href="https://doi.org/10.1145/3405796.3405827">Making QUIC Quicker with NIC Offload</a> <span class="pub-badge">代表作</span><span class="pub-dir">可编程数据平面</span></div>
     <div class="pub-authors"><strong class="first-author">Xiangrui Yang†</strong>, Lars Eggert, Jörg Ott, Steve Uhlig, Zhigang Sun, Gianni Antichi</div>
-    <div class="pub-venue"><em>ACM SIGCOMM</em> (EPIQ Workshop), 2020: 1-7</div>
+    <div class="pub-venue"><em>ACM SIGCOMM</em> (EPIQ Workshop), 2020: 1-7 <strong>（Workshop）</strong></div>
 </div>
 
 <div class="pub-item">
@@ -235,8 +191,6 @@ permalink: /publications/
     <div class="pub-authors">Jie Yan, Wei Quan, <strong>Xiangrui Yang</strong>, Wenwen Fu, Xuyan Jiang, Hailong Yang, Zhigang Sun</div>
     <div class="pub-venue"><em>ACM/IEEE DAC</em>, 2020: 1-6</div>
 </div>
-
-<h2>2019</h2>
 
 <div class="pub-item">
     <div class="pub-title"><a href="https://doi.org/10.1145/3326285.3329067">FAST: A Framework for FPGA-Accelerated Switching and Testing</a> <span class="pub-tag">CCF-B</span><span class="pub-dir">可编程数据平面</span></div>
@@ -246,36 +200,10 @@ permalink: /publications/
 </div>
 
 <div class="pub-item">
-    <div class="pub-title"><a href="https://doi.org/10.3390/electronics9010059">DrawerPipe: A Reconfigurable Pipeline for Network Processing on FPGA-Based SmartNIC</a> <span class="pub-dir">可编程数据平面</span></div>
-    <div class="pub-authors">Junnan Li, Zhigang Sun, Jinli Yan, <strong>Xiangrui Yang</strong>, Yue Jiang, Wei Quan</div>
-    <div class="pub-venue"><em>Electronics</em>, 2019, 9(1): 59</div>
-</div>
-
-<div class="pub-item">
     <div class="pub-title"><a href="https://doi.org/10.1109/hpcc/smartcity/dss.2019.00167">ORTF: Open-Source Reconfigurable Testing Framework for SDN Switches</a> <span class="pub-tag">CCF-C</span><span class="pub-dir">可编程数据平面</span></div>
     <div class="pub-authors">Yue Jiang, <strong>Xiangrui Yang</strong>, Hongyi Chen, Wei Quan, Zhigang Sun, Gaofeng Lv</div>
     <div class="pub-venue"><em>IEEE HPCC/SmartCity/DSS</em>, 2019</div>
 </div>
-
-<div class="pub-item">
-    <div class="pub-title"><a href="https://doi.org/10.3390/electronics8090950">Design and Implementation of CPU &amp; FPGA Co-Design Tester for SDN Switches</a> <span class="pub-dir">可编程数据平面</span></div>
-    <div class="pub-authors">Yue Jiang, Hongyi Chen, <strong>Xiangrui Yang</strong>, Zhigang Sun, Wei Quan</div>
-    <div class="pub-venue"><em>Electronics</em>, 2019, 8(9): 950</div>
-</div>
-
-<div class="pub-item">
-    <div class="pub-title"><a href="https://doi.org/10.1145/3321408.3323087">UniSec</a> <span class="pub-dir">网络系统与安全</span></div>
-    <div class="pub-authors">Jinli Yan, Lu Tang, Junnan Li, <strong>Xiangrui Yang</strong>, Wei Quan, Hongyi Chen, Zhigang Sun</div>
-    <div class="pub-venue"><em>ACM TURC</em>, 2019</div>
-</div>
-
-<div class="pub-item">
-    <div class="pub-title"><a href="https://doi.org/10.1109/dasc/picom/cbdcom/cyberscitech.2019.00179">Dynamic Controller-Switch Mapping Assignment with Genetic Algorithm for Multi-controller SDN</a> <span class="pub-dir">网络系统与安全</span></div>
-    <div class="pub-authors">Biao Han, <strong>Xiangrui Yang</strong>, Xiaoyan Wang</div>
-    <div class="pub-venue"><em>IEEE DASC/PiCom/CBDCom/CyberSciTech</em>, 2019</div>
-</div>
-
-<h2>2018</h2>
 
 <div class="pub-item">
     <div class="pub-title"><a href="https://doi.org/10.7544/issn1000-1239.2018.20170927">DrawerPipe: A Reconfigurable Packet Processing Pipeline for FPGA</a> <span class="pub-tag">CCF-A</span><span class="pub-dir">可编程数据平面</span></div>
@@ -288,8 +216,6 @@ permalink: /publications/
     <div class="pub-authors">Biao Han, <strong>Xiangrui Yang</strong>, Zhigang Sun, Jinfeng Huang, Jinshu Su</div>
     <div class="pub-venue"><em>Security and Communication Networks</em>, 2018</div>
 </div>
-
-<h2>2017</h2>
 
 <div class="pub-item">
     <div class="pub-title"><a href="https://doi.org/10.1109/glocom.2017.8254079">SDN-Based DDoS Attack Detection with Cross-Plane Collaboration and Lightweight Flow Monitoring</a> <span class="pub-tag">CCF-C</span><span class="pub-dir">网络系统与安全</span></div>
