@@ -82,9 +82,9 @@ permalink: /publications/
 <h2>2024</h2>
 
 <div class="pub-item pub-item-featured">
-    <div class="pub-title">FastRMT: A High-Speed Data Plane Programmable System for Microarchitecture Innovation <span class="pub-tag">CCF-A</span><span class="pub-badge">代表作</span><span class="pub-dir">可编程数据平面</span></div>
+    <div class="pub-title"><a href="https://doi.org/10.11897/SP.J.1016.2024.00473">FastRMT: A High-Speed Data Plane Programmable System for Micro-Architecture Innovation</a> <span class="pub-tag">CCF-A</span><span class="pub-badge">代表作</span><span class="pub-dir">可编程数据平面</span></div>
     <div class="pub-authors"><strong class="first-author">Xiangrui Yang†</strong>, Lingbin Zeng, Zhongpei Liu, Yingwen Chen, Gaofeng Lv, Cheng Yang, Jinshu Su</div>
-    <div class="pub-venue"><em>Journal of Computer Research and Development</em>, 2024, 47(2): 473-490</div>
+    <div class="pub-venue"><em>Chinese Journal of Computers</em>, 2024, 47(2): 473-490</div>
     <div class="pub-links"><a class="pub-link" href="http://www.xperis.com.cn/">项目主页</a></div>
 </div>
 

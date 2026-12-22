@@ -52,7 +52,7 @@ permalink: /cv/
 7. **FooDog: Empower TSN for Efficient Policing** - IEEE/ACM ToN, 2025
 8. **Megabits Down to Kilobits: Memory-Efficient TAS for TSN** - DAC 2025
 9. **Isolation Mechanisms for High-Speed Packet-Processing Pipelines** - USENIX NSDI, 2022
-10. **FastRMT: A High-Speed Data Plane Programmable System** - 《计算机研究与发展》, 2024
+10. **FastRMT: A High-Speed Data Plane Programmable System** - 《计算机学报》, 2024
 11. **Making QUIC Quicker with NIC Offload** - ACM SIGCOMM EPIQ, 2020
 
 完整列表见 [论文](/publications/) 页面。
