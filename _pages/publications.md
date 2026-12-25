@@ -29,6 +29,12 @@ permalink: /publications/
 
 <h2>2026</h2>
 
+<div class="pub-item" id="vtoken">
+    <div class="pub-title"><a href="https://arxiv.org/abs/2608.13263">vToken: Token-Level Virtualization for Reclaimable KV Caches</a> <span class="pub-tag">CCF-A</span></div>
+    <div class="pub-authors"><strong class="first-author">Yuanhang Gao†</strong>, <strong class="corresponding-author">Xiangrui Yang*</strong>, Yuanfeng Chen, Hongjia Chen, Qianru Lv, Wenfei Wu, <strong class="corresponding-author">Dongsheng Li*</strong></div>
+    <div class="pub-venue"><em>IEEE Transactions on Computers</em> (TC), Regular Paper，2026 年 12 月 24 日录用 <strong>（共同通讯作者）</strong></div>
+</div>
+
 <div class="pub-item pub-item-featured">
     <div class="pub-title"><a href="https://doi.org/10.1145/3789240.3829196">EPIC: Abstraction and Polymorphism of In-Network Collectives on Ethernet</a> <span class="pub-tag">CCF-A</span><span class="pub-badge">代表作</span><span class="pub-dir">在网计算</span></div>
     <div class="pub-authors">Yitao Yuan, Jianglong Nie, Tianyu Bai, Ruizhe Zhou, Siyuan Cao, Xujie Fan, Yuchen Xu, Junkai Chen, Chenqi Zhao, Nengyuan Zhang, Shaoke Fang, Jiangyuan Chen, Yuanfeng Chen, Jiaqi Sun, Zhan Wang, Xiaohua Xu, Yuchao Zhang, Yang Liu, <strong>Xiangrui Yang</strong>, Jing Lin, Xiaohe Hu, Yang Li, Chao Jiang, Limin Xiao, Weifeng Zhang, Junjie Wang, Wei Cheng, Yazhu Lan, Jianbo Dong, Binzhang Fu, Wenfei Wu</div>

@@ -100,6 +100,11 @@ hide_title: true
 
 <div class="news-item">
     <div class="news-date">2026.12</div>
+    <p>课题组博士生高源航的论文 <a href="{{ '/publications/' | relative_url }}#vtoken"><strong>vToken: Token-Level Virtualization for Reclaimable KV Caches</strong></a> 被 <strong>IEEE Transactions on Computers（TC，CCF-A）</strong>录用。恭喜源航！</p>
+</div>
+
+<div class="news-item">
+    <div class="news-date">2026.12</div>
     <p>课题组 2026 级博士生陈远风以第一作者完成的论文 <strong>"All for One, One for All: A Data-Plane Architecture Bridging Per-Packet and Collective Execution for In-Network Aggregation"</strong> 被 <strong>USENIX NSDI 2027</strong> 录用。恭喜远风！🎉</p>
 </div>
 
