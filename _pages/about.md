@@ -105,7 +105,7 @@ hide_title: true
 
 <div class="news-item">
     <div class="news-date">2026.12</div>
-    <p>课题组 2026 级博士生陈远风以第一作者完成的论文 <strong>"All for One, One for All: A Data-Plane Architecture Bridging Per-Packet and Collective Execution for In-Network Aggregation"</strong> 被 <strong>USENIX NSDI 2027</strong> 录用。恭喜远风！🎉</p>
+    <p>课题组 2026 级博士生陈远风的论文 <strong>"All for One, One for All: A Data-Plane Architecture Bridging Per-Packet and Collective Execution for In-Network Aggregation"</strong> 被 <strong>USENIX NSDI 2027</strong> 录用。恭喜远风！🎉</p>
 </div>
 
 <div class="news-item">
@@ -125,7 +125,7 @@ hide_title: true
 
 <div class="news-item">
     <div class="news-date">2026.11</div>
-    <p>指导 2026 级硕士生陈泓嘉的论文 <strong>“OASIS：面向多租户云的粒度可配置在网聚合服务”</strong>（陈泓嘉第一作者）获 <strong>CCF 中国计算机网络大会（ChinaNet）最佳论文提名</strong>。</p>
+    <p>课题组 2026 级硕士生陈泓嘉的论文 <strong>“OASIS：面向多租户云的粒度可配置在网聚合服务”</strong> 获 <strong>CCF 中国计算机网络大会（ChinaNet）最佳论文提名</strong>。</p>
 </div>
 
 <div class="news-item">

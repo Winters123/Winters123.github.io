@@ -18,7 +18,7 @@ permalink: /publications/
 <div class="pub-item pub-item-featured">
     <div class="pub-title">All for One, One for All: A Data-Plane Architecture Bridging Per-Packet and Collective Execution for In-Network Aggregation <span class="pub-tag">CCF-A</span><span class="pub-badge">代表作</span><span class="pub-dir">在网计算</span></div>
     <div class="pub-authors"><strong class="first-author">Yuanfeng Chen†</strong>, Chengxin Liu, Yuanhang Gao, Hongjia Chen, Ruizhe Zhou, Yitao Yuan, Junkai Chen, Junjie Wang, Wei Chen, Jinshu Su, Wenfei Wu, <strong class="corresponding-author">Xiangrui Yang*</strong></div>
-    <div class="pub-venue"><em>USENIX NSDI</em>, 2027 <strong>（唯一通讯作者）</strong></div>
+    <div class="pub-venue"><em>USENIX NSDI</em>, 2027</div>
 </div>
 
 <div class="pub-item">
@@ -32,7 +32,7 @@ permalink: /publications/
 <div class="pub-item" id="vtoken">
     <div class="pub-title"><a href="https://arxiv.org/abs/2608.13263">vToken: Token-Level Virtualization for Reclaimable KV Caches</a> <span class="pub-tag">CCF-A</span></div>
     <div class="pub-authors"><strong class="first-author">Yuanhang Gao†</strong>, <strong class="corresponding-author">Xiangrui Yang*</strong>, Yuanfeng Chen, Hongjia Chen, Qianru Lv, Wenfei Wu, <strong class="corresponding-author">Dongsheng Li*</strong></div>
-    <div class="pub-venue"><em>IEEE Transactions on Computers</em> (TC), Regular Paper，2026 年 12 月 24 日录用 <strong>（共同通讯作者）</strong></div>
+    <div class="pub-venue"><em>IEEE Transactions on Computers</em> (TC), Regular Paper，2026 年 12 月 24 日录用</div>
 </div>
 
 <div class="pub-item pub-item-featured">
@@ -57,8 +57,8 @@ permalink: /publications/
 
 <div class="pub-item">
     <div class="pub-title"><a href="https://doi.org/10.1109/iwqos65803.2025.11143460">Memory-Efficient Packet Classification at High-Speed: The pRFC Architecture with Heuristic Partitioning</a> <span class="pub-tag">CCF-B</span><span class="pub-dir">可编程数据平面</span></div>
-    <div class="pub-authors">Yuanfeng Chen, <strong>Xiangrui Yang</strong>, Xuyan Jiang, Jincheng Zhong, Gaofeng Lv, Jinfeng Huang</div>
-    <div class="pub-venue"><em>ACM/IEEE IWQoS</em>, 2025 <strong>（共同第一作者）</strong></div>
+    <div class="pub-authors"><strong class="first-author">Yuanfeng Chen†</strong>, <strong class="first-author">Xiangrui Yang†</strong>, Xuyan Jiang, Jincheng Zhong, Gaofeng Lv, Jinfeng Huang</div>
+    <div class="pub-venue"><em>ACM/IEEE IWQoS</em>, 2025</div>
 </div>
 
 <div class="pub-item pub-item-featured">

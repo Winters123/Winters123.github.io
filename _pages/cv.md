@@ -43,7 +43,7 @@ permalink: /cv/
 
 ## 代表性论文
 
-1. **All for One, One for All: A Data-Plane Architecture Bridging Per-Packet and Collective Execution for In-Network Aggregation** - USENIX NSDI, 2027（唯一通讯作者）
+1. **All for One, One for All: A Data-Plane Architecture Bridging Per-Packet and Collective Execution for In-Network Aggregation** - USENIX NSDI, 2027
 2. **TRIAD: An INC-Native Transport with In-band Resource Coordination** - USENIX NSDI, 2027
 3. **EPIC: Abstraction and Polymorphism of In-Network Collectives on Ethernet** - ACM SIGCOMM, 2026
 4. **CacheParallel: Comprehensively Exploring Multi-level Acceleration for Diffusion Models** - ACM/IEEE DAC, 2026
